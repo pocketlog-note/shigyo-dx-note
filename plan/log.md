@@ -8,3 +8,4 @@
 - 2026-11-25 公開（https://pocketlog-note.github.io/shigyo-dx-note/ ）。週1本の定期タスク `shigyo-dx-note-weekly` を登録（毎週木曜11時ごろ）。
 - 2026-11-28 公開: IPA「情報セキュリティ10大脅威2026」組織編（AIが初選出3位）。https://pocketlog-note.github.io/shigyo-dx-note/ に掲載。見直し対象の補助金記事は12/1締切前のため未修正（12/1 17:00 以降に事務局スケジュールで次の締切を確認して直す）。次回: 補助金記事の見直しを先に行う。候補は SECURITY ACTION／お助け隊など。
 - 2026-12-05 公開: IPA「中小企業の情報セキュリティ対策ガイドライン」第4.0版（5か条→6か条）。https://pocketlog-note.github.io/shigyo-dx-note/posts/2026-12-05-ipa-sme-guideline-v4.html 。見直し: 補助金記事の締切を12/1→2027-01-07（8次）に更新。次回: 候補の SECURITY ACTION（公式サイトで宣言手順を確認）。
+- 2026-12-11 公開: IPA SECURITY ACTION の新システム（2026-04-01、GビズID必須）と一つ星・二つ星・補助金との関係。https://pocketlog-note.github.io/shigyo-dx-note/posts/2026-12-11-security-action-2026.html 。見直し: 補助金記事の次の締切 2027-01-07 17:00 は未到来のため据え置き。次回: 候補のお助け隊サービス、GビズIDプライム（公式で取得期間を確認）など。
